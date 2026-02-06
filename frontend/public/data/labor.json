@@ -1,0 +1,2170 @@
+{
+  "Ashburn/Loudoun": [
+    {
+      "date": "2025-11-08",
+      "ops_roles": 95,
+      "construction_roles": 328,
+      "cooling_roles": 26
+    },
+    {
+      "date": "2025-11-09",
+      "ops_roles": 100,
+      "construction_roles": 324,
+      "cooling_roles": 27
+    },
+    {
+      "date": "2025-11-10",
+      "ops_roles": 104,
+      "construction_roles": 321,
+      "cooling_roles": 28
+    },
+    {
+      "date": "2025-11-11",
+      "ops_roles": 106,
+      "construction_roles": 316,
+      "cooling_roles": 27
+    },
+    {
+      "date": "2025-11-12",
+      "ops_roles": 103,
+      "construction_roles": 311,
+      "cooling_roles": 26
+    },
+    {
+      "date": "2025-11-13",
+      "ops_roles": 100,
+      "construction_roles": 307,
+      "cooling_roles": 27
+    },
+    {
+      "date": "2025-11-14",
+      "ops_roles": 99,
+      "construction_roles": 303,
+      "cooling_roles": 26
+    },
+    {
+      "date": "2025-11-15",
+      "ops_roles": 99,
+      "construction_roles": 305,
+      "cooling_roles": 25
+    },
+    {
+      "date": "2025-11-16",
+      "ops_roles": 103,
+      "construction_roles": 308,
+      "cooling_roles": 26
+    },
+    {
+      "date": "2025-11-17",
+      "ops_roles": 100,
+      "construction_roles": 303,
+      "cooling_roles": 26
+    },
+    {
+      "date": "2025-11-18",
+      "ops_roles": 102,
+      "construction_roles": 303,
+      "cooling_roles": 28
+    },
+    {
+      "date": "2025-11-19",
+      "ops_roles": 100,
+      "construction_roles": 306,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-20",
+      "ops_roles": 101,
+      "construction_roles": 305,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-21",
+      "ops_roles": 99,
+      "construction_roles": 308,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-22",
+      "ops_roles": 104,
+      "construction_roles": 310,
+      "cooling_roles": 30
+    },
+    {
+      "date": "2025-11-23",
+      "ops_roles": 108,
+      "construction_roles": 313,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-24",
+      "ops_roles": 107,
+      "construction_roles": 310,
+      "cooling_roles": 30
+    },
+    {
+      "date": "2025-11-25",
+      "ops_roles": 112,
+      "construction_roles": 305,
+      "cooling_roles": 31
+    },
+    {
+      "date": "2025-11-26",
+      "ops_roles": 115,
+      "construction_roles": 307,
+      "cooling_roles": 30
+    },
+    {
+      "date": "2025-11-27",
+      "ops_roles": 120,
+      "construction_roles": 308,
+      "cooling_roles": 32
+    },
+    {
+      "date": "2025-11-28",
+      "ops_roles": 117,
+      "construction_roles": 303,
+      "cooling_roles": 35
+    },
+    {
+      "date": "2025-11-29",
+      "ops_roles": 114,
+      "construction_roles": 298,
+      "cooling_roles": 36
+    },
+    {
+      "date": "2025-11-30",
+      "ops_roles": 114,
+      "construction_roles": 299,
+      "cooling_roles": 37
+    },
+    {
+      "date": "2025-12-01",
+      "ops_roles": 116,
+      "construction_roles": 295,
+      "cooling_roles": 38
+    },
+    {
+      "date": "2025-12-02",
+      "ops_roles": 121,
+      "construction_roles": 294,
+      "cooling_roles": 41
+    },
+    {
+      "date": "2025-12-03",
+      "ops_roles": 120,
+      "construction_roles": 295,
+      "cooling_roles": 43
+    },
+    {
+      "date": "2025-12-04",
+      "ops_roles": 118,
+      "construction_roles": 293,
+      "cooling_roles": 45
+    },
+    {
+      "date": "2025-12-05",
+      "ops_roles": 117,
+      "construction_roles": 292,
+      "cooling_roles": 48
+    },
+    {
+      "date": "2025-12-06",
+      "ops_roles": 117,
+      "construction_roles": 292,
+      "cooling_roles": 49
+    },
+    {
+      "date": "2025-12-07",
+      "ops_roles": 114,
+      "construction_roles": 292,
+      "cooling_roles": 50
+    },
+    {
+      "date": "2025-12-08",
+      "ops_roles": 113,
+      "construction_roles": 293,
+      "cooling_roles": 49
+    },
+    {
+      "date": "2025-12-09",
+      "ops_roles": 118,
+      "construction_roles": 288,
+      "cooling_roles": 51
+    },
+    {
+      "date": "2025-12-10",
+      "ops_roles": 115,
+      "construction_roles": 289,
+      "cooling_roles": 51
+    },
+    {
+      "date": "2025-12-11",
+      "ops_roles": 115,
+      "construction_roles": 290,
+      "cooling_roles": 54
+    },
+    {
+      "date": "2025-12-12",
+      "ops_roles": 120,
+      "construction_roles": 292,
+      "cooling_roles": 57
+    },
+    {
+      "date": "2025-12-13",
+      "ops_roles": 122,
+      "construction_roles": 287,
+      "cooling_roles": 60
+    },
+    {
+      "date": "2025-12-14",
+      "ops_roles": 127,
+      "construction_roles": 284,
+      "cooling_roles": 60
+    },
+    {
+      "date": "2025-12-15",
+      "ops_roles": 125,
+      "construction_roles": 279,
+      "cooling_roles": 61
+    },
+    {
+      "date": "2025-12-16",
+      "ops_roles": 122,
+      "construction_roles": 275,
+      "cooling_roles": 63
+    },
+    {
+      "date": "2025-12-17",
+      "ops_roles": 123,
+      "construction_roles": 278,
+      "cooling_roles": 62
+    },
+    {
+      "date": "2025-12-18",
+      "ops_roles": 128,
+      "construction_roles": 281,
+      "cooling_roles": 61
+    },
+    {
+      "date": "2025-12-19",
+      "ops_roles": 129,
+      "construction_roles": 280,
+      "cooling_roles": 61
+    },
+    {
+      "date": "2025-12-20",
+      "ops_roles": 134,
+      "construction_roles": 282,
+      "cooling_roles": 63
+    },
+    {
+      "date": "2025-12-21",
+      "ops_roles": 134,
+      "construction_roles": 285,
+      "cooling_roles": 63
+    },
+    {
+      "date": "2025-12-22",
+      "ops_roles": 137,
+      "construction_roles": 283,
+      "cooling_roles": 66
+    },
+    {
+      "date": "2025-12-23",
+      "ops_roles": 135,
+      "construction_roles": 284,
+      "cooling_roles": 67
+    },
+    {
+      "date": "2025-12-24",
+      "ops_roles": 135,
+      "construction_roles": 281,
+      "cooling_roles": 66
+    },
+    {
+      "date": "2025-12-25",
+      "ops_roles": 134,
+      "construction_roles": 282,
+      "cooling_roles": 69
+    },
+    {
+      "date": "2025-12-26",
+      "ops_roles": 135,
+      "construction_roles": 279,
+      "cooling_roles": 72
+    },
+    {
+      "date": "2025-12-27",
+      "ops_roles": 136,
+      "construction_roles": 280,
+      "cooling_roles": 73
+    },
+    {
+      "date": "2025-12-28",
+      "ops_roles": 135,
+      "construction_roles": 275,
+      "cooling_roles": 73
+    },
+    {
+      "date": "2025-12-29",
+      "ops_roles": 138,
+      "construction_roles": 272,
+      "cooling_roles": 74
+    },
+    {
+      "date": "2025-12-30",
+      "ops_roles": 143,
+      "construction_roles": 273,
+      "cooling_roles": 74
+    },
+    {
+      "date": "2025-12-31",
+      "ops_roles": 141,
+      "construction_roles": 272,
+      "cooling_roles": 75
+    },
+    {
+      "date": "2026-01-01",
+      "ops_roles": 139,
+      "construction_roles": 274,
+      "cooling_roles": 74
+    },
+    {
+      "date": "2026-01-02",
+      "ops_roles": 142,
+      "construction_roles": 273,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2026-01-03",
+      "ops_roles": 141,
+      "construction_roles": 273,
+      "cooling_roles": 77
+    },
+    {
+      "date": "2026-01-04",
+      "ops_roles": 142,
+      "construction_roles": 268,
+      "cooling_roles": 77
+    },
+    {
+      "date": "2026-01-05",
+      "ops_roles": 145,
+      "construction_roles": 266,
+      "cooling_roles": 78
+    },
+    {
+      "date": "2026-01-06",
+      "ops_roles": 147,
+      "construction_roles": 269,
+      "cooling_roles": 78
+    },
+    {
+      "date": "2026-01-07",
+      "ops_roles": 148,
+      "construction_roles": 267,
+      "cooling_roles": 77
+    },
+    {
+      "date": "2026-01-08",
+      "ops_roles": 146,
+      "construction_roles": 269,
+      "cooling_roles": 79
+    },
+    {
+      "date": "2026-01-09",
+      "ops_roles": 147,
+      "construction_roles": 270,
+      "cooling_roles": 80
+    },
+    {
+      "date": "2026-01-10",
+      "ops_roles": 148,
+      "construction_roles": 273,
+      "cooling_roles": 83
+    },
+    {
+      "date": "2026-01-11",
+      "ops_roles": 153,
+      "construction_roles": 276,
+      "cooling_roles": 82
+    },
+    {
+      "date": "2026-01-12",
+      "ops_roles": 153,
+      "construction_roles": 272,
+      "cooling_roles": 83
+    },
+    {
+      "date": "2026-01-13",
+      "ops_roles": 153,
+      "construction_roles": 275,
+      "cooling_roles": 86
+    },
+    {
+      "date": "2026-01-14",
+      "ops_roles": 158,
+      "construction_roles": 272,
+      "cooling_roles": 87
+    },
+    {
+      "date": "2026-01-15",
+      "ops_roles": 160,
+      "construction_roles": 269,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2026-01-16",
+      "ops_roles": 157,
+      "construction_roles": 269,
+      "cooling_roles": 88
+    },
+    {
+      "date": "2026-01-17",
+      "ops_roles": 158,
+      "construction_roles": 264,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2026-01-18",
+      "ops_roles": 158,
+      "construction_roles": 262,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2026-01-19",
+      "ops_roles": 158,
+      "construction_roles": 262,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2026-01-20",
+      "ops_roles": 163,
+      "construction_roles": 261,
+      "cooling_roles": 92
+    },
+    {
+      "date": "2026-01-21",
+      "ops_roles": 165,
+      "construction_roles": 257,
+      "cooling_roles": 94
+    },
+    {
+      "date": "2026-01-22",
+      "ops_roles": 165,
+      "construction_roles": 254,
+      "cooling_roles": 93
+    },
+    {
+      "date": "2026-01-23",
+      "ops_roles": 163,
+      "construction_roles": 250,
+      "cooling_roles": 96
+    },
+    {
+      "date": "2026-01-24",
+      "ops_roles": 167,
+      "construction_roles": 253,
+      "cooling_roles": 98
+    },
+    {
+      "date": "2026-01-25",
+      "ops_roles": 165,
+      "construction_roles": 256,
+      "cooling_roles": 97
+    },
+    {
+      "date": "2026-01-26",
+      "ops_roles": 165,
+      "construction_roles": 254,
+      "cooling_roles": 100
+    },
+    {
+      "date": "2026-01-27",
+      "ops_roles": 163,
+      "construction_roles": 252,
+      "cooling_roles": 102
+    },
+    {
+      "date": "2026-01-28",
+      "ops_roles": 163,
+      "construction_roles": 249,
+      "cooling_roles": 104
+    },
+    {
+      "date": "2026-01-29",
+      "ops_roles": 165,
+      "construction_roles": 247,
+      "cooling_roles": 103
+    },
+    {
+      "date": "2026-01-30",
+      "ops_roles": 168,
+      "construction_roles": 242,
+      "cooling_roles": 102
+    },
+    {
+      "date": "2026-01-31",
+      "ops_roles": 166,
+      "construction_roles": 245,
+      "cooling_roles": 104
+    },
+    {
+      "date": "2026-02-01",
+      "ops_roles": 168,
+      "construction_roles": 246,
+      "cooling_roles": 103
+    },
+    {
+      "date": "2026-02-02",
+      "ops_roles": 172,
+      "construction_roles": 249,
+      "cooling_roles": 105
+    },
+    {
+      "date": "2026-02-03",
+      "ops_roles": 177,
+      "construction_roles": 252,
+      "cooling_roles": 104
+    },
+    {
+      "date": "2026-02-04",
+      "ops_roles": 174,
+      "construction_roles": 249,
+      "cooling_roles": 104
+    },
+    {
+      "date": "2026-02-05",
+      "ops_roles": 171,
+      "construction_roles": 244,
+      "cooling_roles": 107
+    }
+  ],
+  "Dallas/DFW": [
+    {
+      "date": "2025-11-08",
+      "ops_roles": 96,
+      "construction_roles": 281,
+      "cooling_roles": 47
+    },
+    {
+      "date": "2025-11-09",
+      "ops_roles": 95,
+      "construction_roles": 284,
+      "cooling_roles": 46
+    },
+    {
+      "date": "2025-11-10",
+      "ops_roles": 95,
+      "construction_roles": 285,
+      "cooling_roles": 47
+    },
+    {
+      "date": "2025-11-11",
+      "ops_roles": 99,
+      "construction_roles": 287,
+      "cooling_roles": 48
+    },
+    {
+      "date": "2025-11-12",
+      "ops_roles": 100,
+      "construction_roles": 283,
+      "cooling_roles": 50
+    },
+    {
+      "date": "2025-11-13",
+      "ops_roles": 97,
+      "construction_roles": 281,
+      "cooling_roles": 52
+    },
+    {
+      "date": "2025-11-14",
+      "ops_roles": 99,
+      "construction_roles": 281,
+      "cooling_roles": 52
+    },
+    {
+      "date": "2025-11-15",
+      "ops_roles": 96,
+      "construction_roles": 277,
+      "cooling_roles": 53
+    },
+    {
+      "date": "2025-11-16",
+      "ops_roles": 94,
+      "construction_roles": 273,
+      "cooling_roles": 56
+    },
+    {
+      "date": "2025-11-17",
+      "ops_roles": 95,
+      "construction_roles": 269,
+      "cooling_roles": 59
+    },
+    {
+      "date": "2025-11-18",
+      "ops_roles": 96,
+      "construction_roles": 267,
+      "cooling_roles": 59
+    },
+    {
+      "date": "2025-11-19",
+      "ops_roles": 99,
+      "construction_roles": 270,
+      "cooling_roles": 61
+    },
+    {
+      "date": "2025-11-20",
+      "ops_roles": 101,
+      "construction_roles": 265,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-11-21",
+      "ops_roles": 100,
+      "construction_roles": 266,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-11-22",
+      "ops_roles": 99,
+      "construction_roles": 263,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-11-23",
+      "ops_roles": 104,
+      "construction_roles": 260,
+      "cooling_roles": 63
+    },
+    {
+      "date": "2025-11-24",
+      "ops_roles": 104,
+      "construction_roles": 262,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-11-25",
+      "ops_roles": 106,
+      "construction_roles": 262,
+      "cooling_roles": 66
+    },
+    {
+      "date": "2025-11-26",
+      "ops_roles": 104,
+      "construction_roles": 258,
+      "cooling_roles": 67
+    },
+    {
+      "date": "2025-11-27",
+      "ops_roles": 101,
+      "construction_roles": 257,
+      "cooling_roles": 67
+    },
+    {
+      "date": "2025-11-28",
+      "ops_roles": 106,
+      "construction_roles": 260,
+      "cooling_roles": 69
+    },
+    {
+      "date": "2025-11-29",
+      "ops_roles": 103,
+      "construction_roles": 260,
+      "cooling_roles": 68
+    },
+    {
+      "date": "2025-11-30",
+      "ops_roles": 105,
+      "construction_roles": 258,
+      "cooling_roles": 70
+    },
+    {
+      "date": "2025-12-01",
+      "ops_roles": 108,
+      "construction_roles": 259,
+      "cooling_roles": 72
+    },
+    {
+      "date": "2025-12-02",
+      "ops_roles": 105,
+      "construction_roles": 262,
+      "cooling_roles": 71
+    },
+    {
+      "date": "2025-12-03",
+      "ops_roles": 103,
+      "construction_roles": 259,
+      "cooling_roles": 73
+    },
+    {
+      "date": "2025-12-04",
+      "ops_roles": 100,
+      "construction_roles": 254,
+      "cooling_roles": 73
+    },
+    {
+      "date": "2025-12-05",
+      "ops_roles": 97,
+      "construction_roles": 257,
+      "cooling_roles": 73
+    },
+    {
+      "date": "2025-12-06",
+      "ops_roles": 99,
+      "construction_roles": 258,
+      "cooling_roles": 75
+    },
+    {
+      "date": "2025-12-07",
+      "ops_roles": 97,
+      "construction_roles": 253,
+      "cooling_roles": 77
+    },
+    {
+      "date": "2025-12-08",
+      "ops_roles": 96,
+      "construction_roles": 255,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2025-12-09",
+      "ops_roles": 98,
+      "construction_roles": 253,
+      "cooling_roles": 75
+    },
+    {
+      "date": "2025-12-10",
+      "ops_roles": 97,
+      "construction_roles": 251,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2025-12-11",
+      "ops_roles": 99,
+      "construction_roles": 251,
+      "cooling_roles": 75
+    },
+    {
+      "date": "2025-12-12",
+      "ops_roles": 102,
+      "construction_roles": 254,
+      "cooling_roles": 78
+    },
+    {
+      "date": "2025-12-13",
+      "ops_roles": 101,
+      "construction_roles": 255,
+      "cooling_roles": 81
+    },
+    {
+      "date": "2025-12-14",
+      "ops_roles": 99,
+      "construction_roles": 257,
+      "cooling_roles": 83
+    },
+    {
+      "date": "2025-12-15",
+      "ops_roles": 102,
+      "construction_roles": 260,
+      "cooling_roles": 83
+    },
+    {
+      "date": "2025-12-16",
+      "ops_roles": 102,
+      "construction_roles": 263,
+      "cooling_roles": 84
+    },
+    {
+      "date": "2025-12-17",
+      "ops_roles": 103,
+      "construction_roles": 258,
+      "cooling_roles": 83
+    },
+    {
+      "date": "2025-12-18",
+      "ops_roles": 103,
+      "construction_roles": 257,
+      "cooling_roles": 86
+    },
+    {
+      "date": "2025-12-19",
+      "ops_roles": 100,
+      "construction_roles": 260,
+      "cooling_roles": 88
+    },
+    {
+      "date": "2025-12-20",
+      "ops_roles": 100,
+      "construction_roles": 260,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2025-12-21",
+      "ops_roles": 100,
+      "construction_roles": 262,
+      "cooling_roles": 92
+    },
+    {
+      "date": "2025-12-22",
+      "ops_roles": 105,
+      "construction_roles": 259,
+      "cooling_roles": 94
+    },
+    {
+      "date": "2025-12-23",
+      "ops_roles": 102,
+      "construction_roles": 257,
+      "cooling_roles": 94
+    },
+    {
+      "date": "2025-12-24",
+      "ops_roles": 104,
+      "construction_roles": 253,
+      "cooling_roles": 93
+    },
+    {
+      "date": "2025-12-25",
+      "ops_roles": 102,
+      "construction_roles": 253,
+      "cooling_roles": 95
+    },
+    {
+      "date": "2025-12-26",
+      "ops_roles": 99,
+      "construction_roles": 248,
+      "cooling_roles": 98
+    },
+    {
+      "date": "2025-12-27",
+      "ops_roles": 101,
+      "construction_roles": 244,
+      "cooling_roles": 99
+    },
+    {
+      "date": "2025-12-28",
+      "ops_roles": 102,
+      "construction_roles": 241,
+      "cooling_roles": 98
+    },
+    {
+      "date": "2025-12-29",
+      "ops_roles": 106,
+      "construction_roles": 240,
+      "cooling_roles": 101
+    },
+    {
+      "date": "2025-12-30",
+      "ops_roles": 105,
+      "construction_roles": 241,
+      "cooling_roles": 104
+    },
+    {
+      "date": "2025-12-31",
+      "ops_roles": 108,
+      "construction_roles": 242,
+      "cooling_roles": 105
+    },
+    {
+      "date": "2026-01-01",
+      "ops_roles": 113,
+      "construction_roles": 244,
+      "cooling_roles": 104
+    },
+    {
+      "date": "2026-01-02",
+      "ops_roles": 118,
+      "construction_roles": 243,
+      "cooling_roles": 104
+    },
+    {
+      "date": "2026-01-03",
+      "ops_roles": 123,
+      "construction_roles": 243,
+      "cooling_roles": 107
+    },
+    {
+      "date": "2026-01-04",
+      "ops_roles": 126,
+      "construction_roles": 241,
+      "cooling_roles": 107
+    },
+    {
+      "date": "2026-01-05",
+      "ops_roles": 128,
+      "construction_roles": 237,
+      "cooling_roles": 108
+    },
+    {
+      "date": "2026-01-06",
+      "ops_roles": 125,
+      "construction_roles": 240,
+      "cooling_roles": 109
+    },
+    {
+      "date": "2026-01-07",
+      "ops_roles": 125,
+      "construction_roles": 237,
+      "cooling_roles": 109
+    },
+    {
+      "date": "2026-01-08",
+      "ops_roles": 123,
+      "construction_roles": 234,
+      "cooling_roles": 109
+    },
+    {
+      "date": "2026-01-09",
+      "ops_roles": 124,
+      "construction_roles": 231,
+      "cooling_roles": 111
+    },
+    {
+      "date": "2026-01-10",
+      "ops_roles": 127,
+      "construction_roles": 234,
+      "cooling_roles": 110
+    },
+    {
+      "date": "2026-01-11",
+      "ops_roles": 130,
+      "construction_roles": 229,
+      "cooling_roles": 113
+    },
+    {
+      "date": "2026-01-12",
+      "ops_roles": 134,
+      "construction_roles": 226,
+      "cooling_roles": 115
+    },
+    {
+      "date": "2026-01-13",
+      "ops_roles": 132,
+      "construction_roles": 228,
+      "cooling_roles": 117
+    },
+    {
+      "date": "2026-01-14",
+      "ops_roles": 129,
+      "construction_roles": 230,
+      "cooling_roles": 117
+    },
+    {
+      "date": "2026-01-15",
+      "ops_roles": 129,
+      "construction_roles": 229,
+      "cooling_roles": 120
+    },
+    {
+      "date": "2026-01-16",
+      "ops_roles": 129,
+      "construction_roles": 232,
+      "cooling_roles": 123
+    },
+    {
+      "date": "2026-01-17",
+      "ops_roles": 129,
+      "construction_roles": 232,
+      "cooling_roles": 126
+    },
+    {
+      "date": "2026-01-18",
+      "ops_roles": 131,
+      "construction_roles": 230,
+      "cooling_roles": 129
+    },
+    {
+      "date": "2026-01-19",
+      "ops_roles": 130,
+      "construction_roles": 233,
+      "cooling_roles": 128
+    },
+    {
+      "date": "2026-01-20",
+      "ops_roles": 131,
+      "construction_roles": 228,
+      "cooling_roles": 129
+    },
+    {
+      "date": "2026-01-21",
+      "ops_roles": 134,
+      "construction_roles": 224,
+      "cooling_roles": 129
+    },
+    {
+      "date": "2026-01-22",
+      "ops_roles": 137,
+      "construction_roles": 224,
+      "cooling_roles": 128
+    },
+    {
+      "date": "2026-01-23",
+      "ops_roles": 142,
+      "construction_roles": 221,
+      "cooling_roles": 130
+    },
+    {
+      "date": "2026-01-24",
+      "ops_roles": 144,
+      "construction_roles": 224,
+      "cooling_roles": 130
+    },
+    {
+      "date": "2026-01-25",
+      "ops_roles": 147,
+      "construction_roles": 223,
+      "cooling_roles": 129
+    },
+    {
+      "date": "2026-01-26",
+      "ops_roles": 152,
+      "construction_roles": 224,
+      "cooling_roles": 132
+    },
+    {
+      "date": "2026-01-27",
+      "ops_roles": 155,
+      "construction_roles": 224,
+      "cooling_roles": 134
+    },
+    {
+      "date": "2026-01-28",
+      "ops_roles": 153,
+      "construction_roles": 222,
+      "cooling_roles": 133
+    },
+    {
+      "date": "2026-01-29",
+      "ops_roles": 158,
+      "construction_roles": 224,
+      "cooling_roles": 135
+    },
+    {
+      "date": "2026-01-30",
+      "ops_roles": 156,
+      "construction_roles": 221,
+      "cooling_roles": 135
+    },
+    {
+      "date": "2026-01-31",
+      "ops_roles": 161,
+      "construction_roles": 221,
+      "cooling_roles": 138
+    },
+    {
+      "date": "2026-02-01",
+      "ops_roles": 163,
+      "construction_roles": 217,
+      "cooling_roles": 139
+    },
+    {
+      "date": "2026-02-02",
+      "ops_roles": 163,
+      "construction_roles": 216,
+      "cooling_roles": 141
+    },
+    {
+      "date": "2026-02-03",
+      "ops_roles": 168,
+      "construction_roles": 213,
+      "cooling_roles": 141
+    },
+    {
+      "date": "2026-02-04",
+      "ops_roles": 169,
+      "construction_roles": 216,
+      "cooling_roles": 142
+    },
+    {
+      "date": "2026-02-05",
+      "ops_roles": 166,
+      "construction_roles": 211,
+      "cooling_roles": 142
+    }
+  ],
+  "Phoenix/Mesa": [
+    {
+      "date": "2025-11-08",
+      "ops_roles": 138,
+      "construction_roles": 260,
+      "cooling_roles": 22
+    },
+    {
+      "date": "2025-11-09",
+      "ops_roles": 141,
+      "construction_roles": 261,
+      "cooling_roles": 21
+    },
+    {
+      "date": "2025-11-10",
+      "ops_roles": 138,
+      "construction_roles": 257,
+      "cooling_roles": 23
+    },
+    {
+      "date": "2025-11-11",
+      "ops_roles": 143,
+      "construction_roles": 255,
+      "cooling_roles": 22
+    },
+    {
+      "date": "2025-11-12",
+      "ops_roles": 141,
+      "construction_roles": 253,
+      "cooling_roles": 25
+    },
+    {
+      "date": "2025-11-13",
+      "ops_roles": 143,
+      "construction_roles": 248,
+      "cooling_roles": 24
+    },
+    {
+      "date": "2025-11-14",
+      "ops_roles": 141,
+      "construction_roles": 249,
+      "cooling_roles": 27
+    },
+    {
+      "date": "2025-11-15",
+      "ops_roles": 138,
+      "construction_roles": 248,
+      "cooling_roles": 26
+    },
+    {
+      "date": "2025-11-16",
+      "ops_roles": 139,
+      "construction_roles": 244,
+      "cooling_roles": 27
+    },
+    {
+      "date": "2025-11-17",
+      "ops_roles": 136,
+      "construction_roles": 246,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-18",
+      "ops_roles": 135,
+      "construction_roles": 249,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-19",
+      "ops_roles": 139,
+      "construction_roles": 250,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-20",
+      "ops_roles": 136,
+      "construction_roles": 250,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-21",
+      "ops_roles": 137,
+      "construction_roles": 249,
+      "cooling_roles": 28
+    },
+    {
+      "date": "2025-11-22",
+      "ops_roles": 141,
+      "construction_roles": 251,
+      "cooling_roles": 30
+    },
+    {
+      "date": "2025-11-23",
+      "ops_roles": 142,
+      "construction_roles": 252,
+      "cooling_roles": 30
+    },
+    {
+      "date": "2025-11-24",
+      "ops_roles": 139,
+      "construction_roles": 254,
+      "cooling_roles": 30
+    },
+    {
+      "date": "2025-11-25",
+      "ops_roles": 142,
+      "construction_roles": 255,
+      "cooling_roles": 30
+    },
+    {
+      "date": "2025-11-26",
+      "ops_roles": 141,
+      "construction_roles": 255,
+      "cooling_roles": 29
+    },
+    {
+      "date": "2025-11-27",
+      "ops_roles": 146,
+      "construction_roles": 251,
+      "cooling_roles": 31
+    },
+    {
+      "date": "2025-11-28",
+      "ops_roles": 150,
+      "construction_roles": 252,
+      "cooling_roles": 30
+    },
+    {
+      "date": "2025-11-29",
+      "ops_roles": 149,
+      "construction_roles": 248,
+      "cooling_roles": 31
+    },
+    {
+      "date": "2025-11-30",
+      "ops_roles": 146,
+      "construction_roles": 249,
+      "cooling_roles": 34
+    },
+    {
+      "date": "2025-12-01",
+      "ops_roles": 151,
+      "construction_roles": 248,
+      "cooling_roles": 33
+    },
+    {
+      "date": "2025-12-02",
+      "ops_roles": 151,
+      "construction_roles": 246,
+      "cooling_roles": 33
+    },
+    {
+      "date": "2025-12-03",
+      "ops_roles": 155,
+      "construction_roles": 244,
+      "cooling_roles": 32
+    },
+    {
+      "date": "2025-12-04",
+      "ops_roles": 154,
+      "construction_roles": 244,
+      "cooling_roles": 33
+    },
+    {
+      "date": "2025-12-05",
+      "ops_roles": 153,
+      "construction_roles": 242,
+      "cooling_roles": 34
+    },
+    {
+      "date": "2025-12-06",
+      "ops_roles": 156,
+      "construction_roles": 238,
+      "cooling_roles": 36
+    },
+    {
+      "date": "2025-12-07",
+      "ops_roles": 161,
+      "construction_roles": 234,
+      "cooling_roles": 38
+    },
+    {
+      "date": "2025-12-08",
+      "ops_roles": 158,
+      "construction_roles": 232,
+      "cooling_roles": 38
+    },
+    {
+      "date": "2025-12-09",
+      "ops_roles": 156,
+      "construction_roles": 228,
+      "cooling_roles": 41
+    },
+    {
+      "date": "2025-12-10",
+      "ops_roles": 155,
+      "construction_roles": 223,
+      "cooling_roles": 43
+    },
+    {
+      "date": "2025-12-11",
+      "ops_roles": 153,
+      "construction_roles": 221,
+      "cooling_roles": 45
+    },
+    {
+      "date": "2025-12-12",
+      "ops_roles": 153,
+      "construction_roles": 224,
+      "cooling_roles": 46
+    },
+    {
+      "date": "2025-12-13",
+      "ops_roles": 152,
+      "construction_roles": 226,
+      "cooling_roles": 48
+    },
+    {
+      "date": "2025-12-14",
+      "ops_roles": 157,
+      "construction_roles": 226,
+      "cooling_roles": 50
+    },
+    {
+      "date": "2025-12-15",
+      "ops_roles": 155,
+      "construction_roles": 224,
+      "cooling_roles": 50
+    },
+    {
+      "date": "2025-12-16",
+      "ops_roles": 159,
+      "construction_roles": 220,
+      "cooling_roles": 53
+    },
+    {
+      "date": "2025-12-17",
+      "ops_roles": 160,
+      "construction_roles": 219,
+      "cooling_roles": 54
+    },
+    {
+      "date": "2025-12-18",
+      "ops_roles": 157,
+      "construction_roles": 216,
+      "cooling_roles": 57
+    },
+    {
+      "date": "2025-12-19",
+      "ops_roles": 159,
+      "construction_roles": 211,
+      "cooling_roles": 57
+    },
+    {
+      "date": "2025-12-20",
+      "ops_roles": 162,
+      "construction_roles": 210,
+      "cooling_roles": 60
+    },
+    {
+      "date": "2025-12-21",
+      "ops_roles": 159,
+      "construction_roles": 206,
+      "cooling_roles": 62
+    },
+    {
+      "date": "2025-12-22",
+      "ops_roles": 160,
+      "construction_roles": 205,
+      "cooling_roles": 61
+    },
+    {
+      "date": "2025-12-23",
+      "ops_roles": 160,
+      "construction_roles": 207,
+      "cooling_roles": 61
+    },
+    {
+      "date": "2025-12-24",
+      "ops_roles": 161,
+      "construction_roles": 203,
+      "cooling_roles": 63
+    },
+    {
+      "date": "2025-12-25",
+      "ops_roles": 165,
+      "construction_roles": 206,
+      "cooling_roles": 62
+    },
+    {
+      "date": "2025-12-26",
+      "ops_roles": 164,
+      "construction_roles": 208,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-12-27",
+      "ops_roles": 169,
+      "construction_roles": 205,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-12-28",
+      "ops_roles": 167,
+      "construction_roles": 200,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-12-29",
+      "ops_roles": 165,
+      "construction_roles": 202,
+      "cooling_roles": 67
+    },
+    {
+      "date": "2025-12-30",
+      "ops_roles": 170,
+      "construction_roles": 199,
+      "cooling_roles": 66
+    },
+    {
+      "date": "2025-12-31",
+      "ops_roles": 170,
+      "construction_roles": 198,
+      "cooling_roles": 69
+    },
+    {
+      "date": "2026-01-01",
+      "ops_roles": 173,
+      "construction_roles": 195,
+      "cooling_roles": 72
+    },
+    {
+      "date": "2026-01-02",
+      "ops_roles": 178,
+      "construction_roles": 195,
+      "cooling_roles": 74
+    },
+    {
+      "date": "2026-01-03",
+      "ops_roles": 182,
+      "construction_roles": 193,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2026-01-04",
+      "ops_roles": 182,
+      "construction_roles": 196,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2026-01-05",
+      "ops_roles": 180,
+      "construction_roles": 199,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2026-01-06",
+      "ops_roles": 185,
+      "construction_roles": 199,
+      "cooling_roles": 78
+    },
+    {
+      "date": "2026-01-07",
+      "ops_roles": 182,
+      "construction_roles": 199,
+      "cooling_roles": 78
+    },
+    {
+      "date": "2026-01-08",
+      "ops_roles": 186,
+      "construction_roles": 194,
+      "cooling_roles": 80
+    },
+    {
+      "date": "2026-01-09",
+      "ops_roles": 191,
+      "construction_roles": 195,
+      "cooling_roles": 82
+    },
+    {
+      "date": "2026-01-10",
+      "ops_roles": 189,
+      "construction_roles": 197,
+      "cooling_roles": 84
+    },
+    {
+      "date": "2026-01-11",
+      "ops_roles": 186,
+      "construction_roles": 198,
+      "cooling_roles": 86
+    },
+    {
+      "date": "2026-01-12",
+      "ops_roles": 186,
+      "construction_roles": 199,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2026-01-13",
+      "ops_roles": 185,
+      "construction_roles": 194,
+      "cooling_roles": 90
+    },
+    {
+      "date": "2026-01-14",
+      "ops_roles": 182,
+      "construction_roles": 195,
+      "cooling_roles": 93
+    },
+    {
+      "date": "2026-01-15",
+      "ops_roles": 181,
+      "construction_roles": 191,
+      "cooling_roles": 93
+    },
+    {
+      "date": "2026-01-16",
+      "ops_roles": 180,
+      "construction_roles": 189,
+      "cooling_roles": 94
+    },
+    {
+      "date": "2026-01-17",
+      "ops_roles": 182,
+      "construction_roles": 186,
+      "cooling_roles": 93
+    },
+    {
+      "date": "2026-01-18",
+      "ops_roles": 185,
+      "construction_roles": 186,
+      "cooling_roles": 92
+    },
+    {
+      "date": "2026-01-19",
+      "ops_roles": 187,
+      "construction_roles": 189,
+      "cooling_roles": 94
+    },
+    {
+      "date": "2026-01-20",
+      "ops_roles": 185,
+      "construction_roles": 188,
+      "cooling_roles": 96
+    },
+    {
+      "date": "2026-01-21",
+      "ops_roles": 184,
+      "construction_roles": 184,
+      "cooling_roles": 99
+    },
+    {
+      "date": "2026-01-22",
+      "ops_roles": 183,
+      "construction_roles": 180,
+      "cooling_roles": 102
+    },
+    {
+      "date": "2026-01-23",
+      "ops_roles": 182,
+      "construction_roles": 180,
+      "cooling_roles": 105
+    },
+    {
+      "date": "2026-01-24",
+      "ops_roles": 185,
+      "construction_roles": 182,
+      "cooling_roles": 108
+    },
+    {
+      "date": "2026-01-25",
+      "ops_roles": 182,
+      "construction_roles": 185,
+      "cooling_roles": 111
+    },
+    {
+      "date": "2026-01-26",
+      "ops_roles": 187,
+      "construction_roles": 184,
+      "cooling_roles": 111
+    },
+    {
+      "date": "2026-01-27",
+      "ops_roles": 190,
+      "construction_roles": 187,
+      "cooling_roles": 112
+    },
+    {
+      "date": "2026-01-28",
+      "ops_roles": 195,
+      "construction_roles": 182,
+      "cooling_roles": 112
+    },
+    {
+      "date": "2026-01-29",
+      "ops_roles": 194,
+      "construction_roles": 177,
+      "cooling_roles": 113
+    },
+    {
+      "date": "2026-01-30",
+      "ops_roles": 191,
+      "construction_roles": 175,
+      "cooling_roles": 116
+    },
+    {
+      "date": "2026-01-31",
+      "ops_roles": 194,
+      "construction_roles": 174,
+      "cooling_roles": 119
+    },
+    {
+      "date": "2026-02-01",
+      "ops_roles": 195,
+      "construction_roles": 171,
+      "cooling_roles": 120
+    },
+    {
+      "date": "2026-02-02",
+      "ops_roles": 197,
+      "construction_roles": 174,
+      "cooling_roles": 123
+    },
+    {
+      "date": "2026-02-03",
+      "ops_roles": 195,
+      "construction_roles": 170,
+      "cooling_roles": 124
+    },
+    {
+      "date": "2026-02-04",
+      "ops_roles": 197,
+      "construction_roles": 172,
+      "cooling_roles": 127
+    },
+    {
+      "date": "2026-02-05",
+      "ops_roles": 202,
+      "construction_roles": 174,
+      "cooling_roles": 126
+    }
+  ],
+  "Columbus/OH": [
+    {
+      "date": "2025-11-08",
+      "ops_roles": 135,
+      "construction_roles": 221,
+      "cooling_roles": 34
+    },
+    {
+      "date": "2025-11-09",
+      "ops_roles": 138,
+      "construction_roles": 223,
+      "cooling_roles": 36
+    },
+    {
+      "date": "2025-11-10",
+      "ops_roles": 142,
+      "construction_roles": 221,
+      "cooling_roles": 39
+    },
+    {
+      "date": "2025-11-11",
+      "ops_roles": 141,
+      "construction_roles": 216,
+      "cooling_roles": 42
+    },
+    {
+      "date": "2025-11-12",
+      "ops_roles": 145,
+      "construction_roles": 215,
+      "cooling_roles": 44
+    },
+    {
+      "date": "2025-11-13",
+      "ops_roles": 143,
+      "construction_roles": 211,
+      "cooling_roles": 46
+    },
+    {
+      "date": "2025-11-14",
+      "ops_roles": 147,
+      "construction_roles": 214,
+      "cooling_roles": 48
+    },
+    {
+      "date": "2025-11-15",
+      "ops_roles": 150,
+      "construction_roles": 217,
+      "cooling_roles": 48
+    },
+    {
+      "date": "2025-11-16",
+      "ops_roles": 153,
+      "construction_roles": 220,
+      "cooling_roles": 50
+    },
+    {
+      "date": "2025-11-17",
+      "ops_roles": 152,
+      "construction_roles": 217,
+      "cooling_roles": 51
+    },
+    {
+      "date": "2025-11-18",
+      "ops_roles": 157,
+      "construction_roles": 215,
+      "cooling_roles": 53
+    },
+    {
+      "date": "2025-11-19",
+      "ops_roles": 154,
+      "construction_roles": 218,
+      "cooling_roles": 54
+    },
+    {
+      "date": "2025-11-20",
+      "ops_roles": 159,
+      "construction_roles": 213,
+      "cooling_roles": 56
+    },
+    {
+      "date": "2025-11-21",
+      "ops_roles": 158,
+      "construction_roles": 211,
+      "cooling_roles": 57
+    },
+    {
+      "date": "2025-11-22",
+      "ops_roles": 155,
+      "construction_roles": 210,
+      "cooling_roles": 56
+    },
+    {
+      "date": "2025-11-23",
+      "ops_roles": 157,
+      "construction_roles": 211,
+      "cooling_roles": 58
+    },
+    {
+      "date": "2025-11-24",
+      "ops_roles": 159,
+      "construction_roles": 213,
+      "cooling_roles": 61
+    },
+    {
+      "date": "2025-11-25",
+      "ops_roles": 156,
+      "construction_roles": 208,
+      "cooling_roles": 60
+    },
+    {
+      "date": "2025-11-26",
+      "ops_roles": 155,
+      "construction_roles": 207,
+      "cooling_roles": 63
+    },
+    {
+      "date": "2025-11-27",
+      "ops_roles": 154,
+      "construction_roles": 207,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-11-28",
+      "ops_roles": 155,
+      "construction_roles": 206,
+      "cooling_roles": 64
+    },
+    {
+      "date": "2025-11-29",
+      "ops_roles": 160,
+      "construction_roles": 207,
+      "cooling_roles": 66
+    },
+    {
+      "date": "2025-11-30",
+      "ops_roles": 163,
+      "construction_roles": 205,
+      "cooling_roles": 66
+    },
+    {
+      "date": "2025-12-01",
+      "ops_roles": 165,
+      "construction_roles": 204,
+      "cooling_roles": 66
+    },
+    {
+      "date": "2025-12-02",
+      "ops_roles": 165,
+      "construction_roles": 201,
+      "cooling_roles": 69
+    },
+    {
+      "date": "2025-12-03",
+      "ops_roles": 166,
+      "construction_roles": 202,
+      "cooling_roles": 69
+    },
+    {
+      "date": "2025-12-04",
+      "ops_roles": 166,
+      "construction_roles": 205,
+      "cooling_roles": 72
+    },
+    {
+      "date": "2025-12-05",
+      "ops_roles": 164,
+      "construction_roles": 205,
+      "cooling_roles": 74
+    },
+    {
+      "date": "2025-12-06",
+      "ops_roles": 163,
+      "construction_roles": 204,
+      "cooling_roles": 73
+    },
+    {
+      "date": "2025-12-07",
+      "ops_roles": 165,
+      "construction_roles": 201,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2025-12-08",
+      "ops_roles": 167,
+      "construction_roles": 203,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2025-12-09",
+      "ops_roles": 169,
+      "construction_roles": 204,
+      "cooling_roles": 76
+    },
+    {
+      "date": "2025-12-10",
+      "ops_roles": 168,
+      "construction_roles": 205,
+      "cooling_roles": 79
+    },
+    {
+      "date": "2025-12-11",
+      "ops_roles": 168,
+      "construction_roles": 203,
+      "cooling_roles": 80
+    },
+    {
+      "date": "2025-12-12",
+      "ops_roles": 173,
+      "construction_roles": 203,
+      "cooling_roles": 79
+    },
+    {
+      "date": "2025-12-13",
+      "ops_roles": 173,
+      "construction_roles": 206,
+      "cooling_roles": 78
+    },
+    {
+      "date": "2025-12-14",
+      "ops_roles": 178,
+      "construction_roles": 207,
+      "cooling_roles": 79
+    },
+    {
+      "date": "2025-12-15",
+      "ops_roles": 180,
+      "construction_roles": 202,
+      "cooling_roles": 81
+    },
+    {
+      "date": "2025-12-16",
+      "ops_roles": 185,
+      "construction_roles": 201,
+      "cooling_roles": 83
+    },
+    {
+      "date": "2025-12-17",
+      "ops_roles": 190,
+      "construction_roles": 201,
+      "cooling_roles": 82
+    },
+    {
+      "date": "2025-12-18",
+      "ops_roles": 192,
+      "construction_roles": 203,
+      "cooling_roles": 83
+    },
+    {
+      "date": "2025-12-19",
+      "ops_roles": 193,
+      "construction_roles": 201,
+      "cooling_roles": 82
+    },
+    {
+      "date": "2025-12-20",
+      "ops_roles": 193,
+      "construction_roles": 200,
+      "cooling_roles": 85
+    },
+    {
+      "date": "2025-12-21",
+      "ops_roles": 191,
+      "construction_roles": 203,
+      "cooling_roles": 88
+    },
+    {
+      "date": "2025-12-22",
+      "ops_roles": 189,
+      "construction_roles": 199,
+      "cooling_roles": 90
+    },
+    {
+      "date": "2025-12-23",
+      "ops_roles": 193,
+      "construction_roles": 196,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2025-12-24",
+      "ops_roles": 193,
+      "construction_roles": 199,
+      "cooling_roles": 90
+    },
+    {
+      "date": "2025-12-25",
+      "ops_roles": 193,
+      "construction_roles": 198,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2025-12-26",
+      "ops_roles": 191,
+      "construction_roles": 198,
+      "cooling_roles": 89
+    },
+    {
+      "date": "2025-12-27",
+      "ops_roles": 194,
+      "construction_roles": 197,
+      "cooling_roles": 88
+    },
+    {
+      "date": "2025-12-28",
+      "ops_roles": 196,
+      "construction_roles": 196,
+      "cooling_roles": 90
+    },
+    {
+      "date": "2025-12-29",
+      "ops_roles": 194,
+      "construction_roles": 196,
+      "cooling_roles": 91
+    },
+    {
+      "date": "2025-12-30",
+      "ops_roles": 194,
+      "construction_roles": 192,
+      "cooling_roles": 91
+    },
+    {
+      "date": "2025-12-31",
+      "ops_roles": 193,
+      "construction_roles": 192,
+      "cooling_roles": 94
+    },
+    {
+      "date": "2026-01-01",
+      "ops_roles": 193,
+      "construction_roles": 193,
+      "cooling_roles": 96
+    },
+    {
+      "date": "2026-01-02",
+      "ops_roles": 198,
+      "construction_roles": 189,
+      "cooling_roles": 96
+    },
+    {
+      "date": "2026-01-03",
+      "ops_roles": 201,
+      "construction_roles": 191,
+      "cooling_roles": 97
+    },
+    {
+      "date": "2026-01-04",
+      "ops_roles": 198,
+      "construction_roles": 186,
+      "cooling_roles": 100
+    },
+    {
+      "date": "2026-01-05",
+      "ops_roles": 199,
+      "construction_roles": 183,
+      "cooling_roles": 99
+    },
+    {
+      "date": "2026-01-06",
+      "ops_roles": 200,
+      "construction_roles": 179,
+      "cooling_roles": 98
+    },
+    {
+      "date": "2026-01-07",
+      "ops_roles": 202,
+      "construction_roles": 176,
+      "cooling_roles": 100
+    },
+    {
+      "date": "2026-01-08",
+      "ops_roles": 205,
+      "construction_roles": 179,
+      "cooling_roles": 99
+    },
+    {
+      "date": "2026-01-09",
+      "ops_roles": 210,
+      "construction_roles": 181,
+      "cooling_roles": 102
+    },
+    {
+      "date": "2026-01-10",
+      "ops_roles": 207,
+      "construction_roles": 178,
+      "cooling_roles": 104
+    },
+    {
+      "date": "2026-01-11",
+      "ops_roles": 204,
+      "construction_roles": 177,
+      "cooling_roles": 105
+    },
+    {
+      "date": "2026-01-12",
+      "ops_roles": 203,
+      "construction_roles": 175,
+      "cooling_roles": 108
+    },
+    {
+      "date": "2026-01-13",
+      "ops_roles": 208,
+      "construction_roles": 178,
+      "cooling_roles": 109
+    },
+    {
+      "date": "2026-01-14",
+      "ops_roles": 211,
+      "construction_roles": 175,
+      "cooling_roles": 109
+    },
+    {
+      "date": "2026-01-15",
+      "ops_roles": 213,
+      "construction_roles": 178,
+      "cooling_roles": 111
+    },
+    {
+      "date": "2026-01-16",
+      "ops_roles": 216,
+      "construction_roles": 173,
+      "cooling_roles": 112
+    },
+    {
+      "date": "2026-01-17",
+      "ops_roles": 221,
+      "construction_roles": 174,
+      "cooling_roles": 114
+    },
+    {
+      "date": "2026-01-18",
+      "ops_roles": 226,
+      "construction_roles": 176,
+      "cooling_roles": 115
+    },
+    {
+      "date": "2026-01-19",
+      "ops_roles": 227,
+      "construction_roles": 173,
+      "cooling_roles": 115
+    },
+    {
+      "date": "2026-01-20",
+      "ops_roles": 231,
+      "construction_roles": 173,
+      "cooling_roles": 118
+    },
+    {
+      "date": "2026-01-21",
+      "ops_roles": 233,
+      "construction_roles": 172,
+      "cooling_roles": 121
+    },
+    {
+      "date": "2026-01-22",
+      "ops_roles": 235,
+      "construction_roles": 173,
+      "cooling_roles": 122
+    },
+    {
+      "date": "2026-01-23",
+      "ops_roles": 237,
+      "construction_roles": 172,
+      "cooling_roles": 122
+    },
+    {
+      "date": "2026-01-24",
+      "ops_roles": 242,
+      "construction_roles": 169,
+      "cooling_roles": 123
+    },
+    {
+      "date": "2026-01-25",
+      "ops_roles": 240,
+      "construction_roles": 165,
+      "cooling_roles": 125
+    },
+    {
+      "date": "2026-01-26",
+      "ops_roles": 242,
+      "construction_roles": 160,
+      "cooling_roles": 125
+    },
+    {
+      "date": "2026-01-27",
+      "ops_roles": 239,
+      "construction_roles": 155,
+      "cooling_roles": 124
+    },
+    {
+      "date": "2026-01-28",
+      "ops_roles": 238,
+      "construction_roles": 154,
+      "cooling_roles": 125
+    },
+    {
+      "date": "2026-01-29",
+      "ops_roles": 238,
+      "construction_roles": 152,
+      "cooling_roles": 124
+    },
+    {
+      "date": "2026-01-30",
+      "ops_roles": 238,
+      "construction_roles": 149,
+      "cooling_roles": 123
+    },
+    {
+      "date": "2026-01-31",
+      "ops_roles": 240,
+      "construction_roles": 149,
+      "cooling_roles": 122
+    },
+    {
+      "date": "2026-02-01",
+      "ops_roles": 240,
+      "construction_roles": 144,
+      "cooling_roles": 123
+    },
+    {
+      "date": "2026-02-02",
+      "ops_roles": 242,
+      "construction_roles": 146,
+      "cooling_roles": 122
+    },
+    {
+      "date": "2026-02-03",
+      "ops_roles": 247,
+      "construction_roles": 144,
+      "cooling_roles": 124
+    },
+    {
+      "date": "2026-02-04",
+      "ops_roles": 252,
+      "construction_roles": 141,
+      "cooling_roles": 123
+    },
+    {
+      "date": "2026-02-05",
+      "ops_roles": 253,
+      "construction_roles": 140,
+      "cooling_roles": 124
+    }
+  ]
+}

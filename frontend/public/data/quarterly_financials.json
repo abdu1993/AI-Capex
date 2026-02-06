@@ -1,0 +1,214 @@
+[
+  {
+    "provider": "Amazon/AWS",
+    "quarterly": [
+      {
+        "quarter": "2024-Q1",
+        "ai_capex_bn": 15.0,
+        "ai_revenue_bn": 25.0,
+        "conversion_velocity": 1.667
+      },
+      {
+        "quarter": "2024-Q2",
+        "ai_capex_bn": 16.8,
+        "ai_revenue_bn": 27.0,
+        "conversion_velocity": 1.607
+      },
+      {
+        "quarter": "2024-Q3",
+        "ai_capex_bn": 18.82,
+        "ai_revenue_bn": 29.16,
+        "conversion_velocity": 1.549
+      },
+      {
+        "quarter": "2024-Q4",
+        "ai_capex_bn": 21.07,
+        "ai_revenue_bn": 31.49,
+        "conversion_velocity": 1.495
+      },
+      {
+        "quarter": "2025-Q1",
+        "ai_capex_bn": 23.6,
+        "ai_revenue_bn": 34.01,
+        "conversion_velocity": 1.441
+      },
+      {
+        "quarter": "2025-Q2",
+        "ai_capex_bn": 26.44,
+        "ai_revenue_bn": 36.73,
+        "conversion_velocity": 1.389
+      },
+      {
+        "quarter": "2025-Q3",
+        "ai_capex_bn": 29.61,
+        "ai_revenue_bn": 39.67,
+        "conversion_velocity": 1.34
+      },
+      {
+        "quarter": "2025-Q4",
+        "ai_capex_bn": 33.16,
+        "ai_revenue_bn": 42.85,
+        "conversion_velocity": 1.292
+      }
+    ]
+  },
+  {
+    "provider": "Google/Alphabet",
+    "quarterly": [
+      {
+        "quarter": "2024-Q1",
+        "ai_capex_bn": 12.0,
+        "ai_revenue_bn": 10.0,
+        "conversion_velocity": 0.833
+      },
+      {
+        "quarter": "2024-Q2",
+        "ai_capex_bn": 13.8,
+        "ai_revenue_bn": 11.0,
+        "conversion_velocity": 0.797
+      },
+      {
+        "quarter": "2024-Q3",
+        "ai_capex_bn": 15.87,
+        "ai_revenue_bn": 12.1,
+        "conversion_velocity": 0.762
+      },
+      {
+        "quarter": "2024-Q4",
+        "ai_capex_bn": 18.25,
+        "ai_revenue_bn": 13.31,
+        "conversion_velocity": 0.729
+      },
+      {
+        "quarter": "2025-Q1",
+        "ai_capex_bn": 20.99,
+        "ai_revenue_bn": 14.64,
+        "conversion_velocity": 0.697
+      },
+      {
+        "quarter": "2025-Q2",
+        "ai_capex_bn": 24.14,
+        "ai_revenue_bn": 16.11,
+        "conversion_velocity": 0.667
+      },
+      {
+        "quarter": "2025-Q3",
+        "ai_capex_bn": 27.76,
+        "ai_revenue_bn": 17.72,
+        "conversion_velocity": 0.638
+      },
+      {
+        "quarter": "2025-Q4",
+        "ai_capex_bn": 31.92,
+        "ai_revenue_bn": 19.49,
+        "conversion_velocity": 0.611
+      }
+    ]
+  },
+  {
+    "provider": "Microsoft",
+    "quarterly": [
+      {
+        "quarter": "2024-Q1",
+        "ai_capex_bn": 14.0,
+        "ai_revenue_bn": 18.0,
+        "conversion_velocity": 1.286
+      },
+      {
+        "quarter": "2024-Q2",
+        "ai_capex_bn": 15.96,
+        "ai_revenue_bn": 19.62,
+        "conversion_velocity": 1.229
+      },
+      {
+        "quarter": "2024-Q3",
+        "ai_capex_bn": 18.19,
+        "ai_revenue_bn": 21.39,
+        "conversion_velocity": 1.176
+      },
+      {
+        "quarter": "2024-Q4",
+        "ai_capex_bn": 20.74,
+        "ai_revenue_bn": 23.31,
+        "conversion_velocity": 1.124
+      },
+      {
+        "quarter": "2025-Q1",
+        "ai_capex_bn": 23.65,
+        "ai_revenue_bn": 25.41,
+        "conversion_velocity": 1.074
+      },
+      {
+        "quarter": "2025-Q2",
+        "ai_capex_bn": 26.96,
+        "ai_revenue_bn": 27.7,
+        "conversion_velocity": 1.027
+      },
+      {
+        "quarter": "2025-Q3",
+        "ai_capex_bn": 30.73,
+        "ai_revenue_bn": 30.19,
+        "conversion_velocity": 0.982
+      },
+      {
+        "quarter": "2025-Q4",
+        "ai_capex_bn": 35.03,
+        "ai_revenue_bn": 32.9,
+        "conversion_velocity": 0.939
+      }
+    ]
+  },
+  {
+    "provider": "Meta",
+    "quarterly": [
+      {
+        "quarter": "2024-Q1",
+        "ai_capex_bn": 9.0,
+        "ai_revenue_bn": 12.0,
+        "conversion_velocity": 1.333
+      },
+      {
+        "quarter": "2024-Q2",
+        "ai_capex_bn": 10.62,
+        "ai_revenue_bn": 12.84,
+        "conversion_velocity": 1.209
+      },
+      {
+        "quarter": "2024-Q3",
+        "ai_capex_bn": 12.53,
+        "ai_revenue_bn": 13.74,
+        "conversion_velocity": 1.097
+      },
+      {
+        "quarter": "2024-Q4",
+        "ai_capex_bn": 14.79,
+        "ai_revenue_bn": 14.7,
+        "conversion_velocity": 0.994
+      },
+      {
+        "quarter": "2025-Q1",
+        "ai_capex_bn": 17.45,
+        "ai_revenue_bn": 15.73,
+        "conversion_velocity": 0.901
+      },
+      {
+        "quarter": "2025-Q2",
+        "ai_capex_bn": 20.59,
+        "ai_revenue_bn": 16.83,
+        "conversion_velocity": 0.817
+      },
+      {
+        "quarter": "2025-Q3",
+        "ai_capex_bn": 24.3,
+        "ai_revenue_bn": 18.01,
+        "conversion_velocity": 0.741
+      },
+      {
+        "quarter": "2025-Q4",
+        "ai_capex_bn": 28.67,
+        "ai_revenue_bn": 19.27,
+        "conversion_velocity": 0.672
+      }
+    ]
+  }
+]

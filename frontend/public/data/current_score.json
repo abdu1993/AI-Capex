@@ -1,0 +1,48 @@
+{
+  "score": 59.7,
+  "components": {
+    "power_baseload": {
+      "score": 0.718,
+      "confidence": 0.9
+    },
+    "gpu_spot_tightness": {
+      "score": 0.32,
+      "confidence": 0.85
+    },
+    "token_deflation": {
+      "score": 0.735,
+      "confidence": 0.8
+    },
+    "bandwidth_proxy": {
+      "score": 0.6,
+      "confidence": 0.75
+    },
+    "water_anomaly": {
+      "score": 0.5,
+      "confidence": 0.1
+    },
+    "labor_ops_ramp": {
+      "score": 0.5,
+      "confidence": 0.1
+    },
+    "shadow_price_spread": {
+      "score": 0.5,
+      "confidence": 0.1
+    },
+    "pue_cooling": {
+      "score": 0.5,
+      "confidence": 0.1
+    }
+  },
+  "weights": {
+    "power_baseload": 25,
+    "gpu_spot_tightness": 15,
+    "token_deflation": 15,
+    "bandwidth_proxy": 10,
+    "water_anomaly": 10,
+    "labor_ops_ramp": 10,
+    "shadow_price_spread": 10,
+    "pue_cooling": 5
+  },
+  "timestamp_utc": "2026-02-06T17:19:39.700063+00:00"
+}
